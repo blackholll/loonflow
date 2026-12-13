@@ -18,7 +18,7 @@ click-didyoumean==0.3.1
 click-plugins==1.1.1.2
 click-repl==0.3.0
 cryptography==46.0.5
-Django==5.2.12
+Django==5.2.20
 docutils==0.21.2
 h11==0.16.0
 httpcore==1.0.9
