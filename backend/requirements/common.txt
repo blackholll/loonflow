@@ -17,8 +17,8 @@ click==8.3.0
 click-didyoumean==0.3.1
 click-plugins==1.1.1.2
 click-repl==0.3.0
-cryptography==46.0.5
-Django==5.2.12
+cryptography==51.0.1 
+Django==5.2.20
 docutils==0.21.2
 h11==0.16.0
 httpcore==1.0.9
@@ -47,7 +47,7 @@ python-dotenv==1.2.2
 python-multipart==0.0.26
 redis==6.4.0
 referencing==0.37.0
-requests==2.32.5
+requests==2.34.2
 roman-numerals-py==3.1.0
 rpds-py==0.30.0
 schema==0.7.7
@@ -64,7 +64,7 @@ sphinxcontrib-jquery==4.1
 sphinxcontrib-jsmath==1.0.1
 sphinxcontrib-qthelp==2.0.0
 sphinxcontrib-serializinghtml==2.0.0
-sqlparse==0.5.4
+sqlparse==0.6.1
 sse-starlette==3.3.4
 starlette==1.0.0
 typing-inspection==0.4.2

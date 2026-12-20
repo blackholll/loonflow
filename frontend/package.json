@@ -96,7 +96,7 @@
   "resolutions": {
     "lodash": "4.17.23",
     "webpack": "5.105.0",
-    "axios": "1.13.5",
+    "axios": "1.22.0",
     "jsonpath": "1.2.1",
     "rollup": "2.80.0",
     "minimatch": "3.1.5",
